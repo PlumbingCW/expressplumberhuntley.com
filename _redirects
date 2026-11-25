@@ -1,0 +1,2 @@
+# Intentionally empty. Cloudflare Pages serves slug/index.html at trailing-slash URLs natively.
+# Add a rule here only for a real legacy URL that needs a 301.
